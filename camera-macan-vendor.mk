@@ -10,6 +10,8 @@ PRODUCT_COPY_FILES += \
     proprietary/vendor/oneplus/camera-macan/proprietary/odm/etc/camera/camera_engmode.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/camera_engmode.xml \
     proprietary/vendor/oneplus/camera-macan/proprietary/odm/etc/camera/cfr_bin/CFR_macanExMain.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_macanExMain.bin \
     proprietary/vendor/oneplus/camera-macan/proprietary/odm/etc/camera/cfr_bin/CFR_macanExWide.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_macanExWide.bin \
+    proprietary/vendor/oneplus/camera-macan/proprietary/odm/etc/camera/eis_camera.vcfg:$(TARGET_COPY_OUT_ODM)/etc/camera/eis_camera.vcfg \
+    proprietary/vendor/oneplus/camera-macan/proprietary/odm/etc/camera/facerestore/InitParams.json:$(TARGET_COPY_OUT_ODM)/etc/camera/facerestore/InitParams.json \
     proprietary/vendor/oneplus/camera-macan/proprietary/odm/etc/camera/config/camera_third_party_feature_config.protobuf:$(TARGET_COPY_OUT_ODM)/etc/camera/config/camera_third_party_feature_config.protobuf \
     proprietary/vendor/oneplus/camera-macan/proprietary/odm/etc/camera/config/camera_unit_config:$(TARGET_COPY_OUT_ODM)/etc/camera/config/camera_unit_config \
     proprietary/vendor/oneplus/camera-macan/proprietary/odm/etc/camera/config/camera_unit_feature_config.protobuf:$(TARGET_COPY_OUT_ODM)/etc/camera/config/camera_unit_feature_config.protobuf \
@@ -31,6 +33,8 @@ PRODUCT_COPY_FILES += \
     proprietary/vendor/oneplus/camera-macan/proprietary/odm/etc/camera/dng/ToneCurve_macanExMain.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/dng/ToneCurve_macanExMain.txt \
     proprietary/vendor/oneplus/camera-macan/proprietary/odm/etc/camera/dng/ToneCurve_macanExWide.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/dng/ToneCurve_macanExWide.txt \
     proprietary/vendor/oneplus/camera-macan/proprietary/odm/etc/camera/fwk_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/fwk_config.json \
+    proprietary/vendor/oneplus/camera-macan/proprietary/odm/etc/camera/oplus_eis_camera.vcfg:$(TARGET_COPY_OUT_ODM)/etc/camera/oplus_eis_camera.vcfg \
+    proprietary/vendor/oneplus/camera-macan/proprietary/odm/etc/camera/vainr_cfg.json:$(TARGET_COPY_OUT_ODM)/etc/camera/vainr_cfg.json \
     proprietary/vendor/oneplus/camera-macan/proprietary/odm/lib64/camera/awb_parameter_macanExFront.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_macanExFront.bin \
     proprietary/vendor/oneplus/camera-macan/proprietary/odm/lib64/camera/awb_parameter_macanExMain.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_macanExMain.bin \
     proprietary/vendor/oneplus/camera-macan/proprietary/odm/lib64/camera/awb_parameter_macanExWide.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_macanExWide.bin \
@@ -48,8 +52,3 @@ PRODUCT_COPY_FILES += \
     proprietary/vendor/oneplus/camera-macan/proprietary/odm/lib64/camera/libpdCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libpdCustomParam_Cam0.bin \
     proprietary/vendor/oneplus/camera-macan/proprietary/odm/lib64/camera/libpdCustomParam_Cam2.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libpdCustomParam_Cam2.bin \
     proprietary/vendor/oneplus/camera-macan/proprietary/odm/lib64/camera/libpdCustomParam_Cam3.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libpdCustomParam_Cam3.bin
-
-PRODUCT_PACKAGES += \
-    com.qti.sensor.macanExFront \
-    com.qti.sensor.macanExMain \
-    com.qti.sensor.macanExWide
